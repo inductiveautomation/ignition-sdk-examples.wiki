@@ -1,1 +1,1 @@
-Welcome to the ignition-sdk-examples wiki!
+Welcome to the ignition-sdk-examples wiki.
