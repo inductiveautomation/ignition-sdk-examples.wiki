@@ -1,6 +1,5 @@
-
 ## Javadoc Archive
-Below is an archive of Ignition javadocs.
+Below is an archive of Ignition Javadocs.
 
 ### 8.1
 * [8.1.32](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.32/index.html)
