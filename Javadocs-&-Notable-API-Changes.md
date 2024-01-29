@@ -8,6 +8,7 @@ Below is an archive of Ignition Javadocs.
 * [8.1.35](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.35/index.html)
 * ~~8.1.34~~ [Pulled](https://forum.inductiveautomation.com/t/8-1-34-pulled-8-1-35-emergency-release/82750)
 * [8.1.33](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.33/index.html)
+  * The Ignition platform and associated modules are now compiled with Java 17/minimum bytecode version 61.0
 * [8.1.32](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.32/index.html)
 * [8.1.31](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.31/index.html)
 * [8.1.30](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.30/index.html)
