@@ -1,2 +1,3 @@
 ### 8.3
+* [8.3.0-beta2](https://files.inductiveautomation.com/sdk/storybook/ignition83/ignition-web-ui/8.3.0-beta2/index.html)
 * [8.3.0-beta1](https://files.inductiveautomation.com/sdk/storybook/ignition83/ignition-web-ui/8.3.0-beta1/index.html)
