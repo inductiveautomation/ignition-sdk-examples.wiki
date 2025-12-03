@@ -3,10 +3,6 @@ Below is an archive of Ignition Javadocs.
 
 ### 8.3
 * [8.3.2](https://files.inductiveautomation.com/sdk/javadoc/ignition83/8.3.2/index.html)
-* [8.3.2-rc2](https://files.inductiveautomation.com/sdk/javadoc/ignition83/8.3.2-rc2/index.html)
-* [8.3.3-SNAPSHOT](https://files.inductiveautomation.com/sdk/javadoc/ignition83/8.3.3-SNAPSHOT/index.html)
-* [8.3.2-rc1](https://files.inductiveautomation.com/sdk/javadoc/ignition83/8.3.2-rc1/index.html)
-* [8.3.2-SNAPSHOT](https://files.inductiveautomation.com/sdk/javadoc/ignition83/8.3.2-SNAPSHOT/index.html)
 * [8.3.1](https://files.inductiveautomation.com/sdk/javadoc/ignition83/8.3.1/index.html)
 * [8.3.0](https://files.inductiveautomation.com/sdk/javadoc/ignition83/8.3.0/index.html)
 
