@@ -13,3 +13,6 @@
 * 8.3.1: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.1/index.html)
 * 8.3.0: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.0/index.html)
 
+<hr/>
+
+_**2026-02-25:** Storybooks migrated to a new S3 bucket and context path prefix as follows: `https://files.inductiveautomation.com/sdk/storybook/` > `https://sdk.inductiveautomation.com/storybook/`. If you have bookmarks to the old URLs, at some point they will break. You should update them according to the links in this page._

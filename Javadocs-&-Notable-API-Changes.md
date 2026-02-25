@@ -85,3 +85,7 @@ Below is an archive of Ignition Javadocs.
 ### 7.9
 
 * [7.9.21](https://sdk.inductiveautomation.com/javadoc/ignition79/7921/index.html)
+
+<hr/>
+
+_**2026-02-25:** Javadocs migrated to a new S3 bucket and context path prefix as follows: `https://files.inductiveautomation.com/sdk/javadoc/` > `https://sdk.inductiveautomation.com/javadoc/`. If you have bookmarks to the old URLs, at some point they will break. You should update them according to the links in this page._
