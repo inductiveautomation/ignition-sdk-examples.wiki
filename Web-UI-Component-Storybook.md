@@ -1,4 +1,5 @@
 ### 8.3
+* 8.3.6: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.6/index.html)
 * 8.3.7-SNAPSHOT: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.7-SNAPSHOT/index.html)
 * 8.3.6-SNAPSHOT: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.6-SNAPSHOT/index.html)
 * ~~8.3.5~~ [Pulled](https://forum.inductiveautomation.com/t/8-3-5-pulled-8-3-6-emergency-release/115251)
