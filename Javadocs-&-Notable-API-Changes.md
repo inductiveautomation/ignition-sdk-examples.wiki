@@ -2,6 +2,7 @@
 Below is an archive of Ignition Javadocs.
 
 ### 8.3
+* [8.3.6](https://sdk.inductiveautomation.com/javadoc/ignition83/8.3.6/index.html)
 * [8.3.7-SNAPSHOT](https://sdk.inductiveautomation.com/javadoc/ignition83/8.3.7-SNAPSHOT/index.html)
 * [8.3.6-SNAPSHOT](https://sdk.inductiveautomation.com/javadoc/ignition83/8.3.6-SNAPSHOT/index.html)
 * ~~8.3.5~~ [Pulled](https://forum.inductiveautomation.com/t/8-3-5-pulled-8-3-6-emergency-release/115251)
