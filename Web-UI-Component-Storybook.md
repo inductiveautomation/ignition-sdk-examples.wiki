@@ -1,4 +1,5 @@
 ### 8.3
+* 8.3.8-rc1: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.8-rc1/index.html)
 * 8.3.7: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.7/index.html)
 * 8.3.8-SNAPSHOT: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.8-SNAPSHOT/index.html)
 * 8.3.7-rc1: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.7-rc1/index.html)
