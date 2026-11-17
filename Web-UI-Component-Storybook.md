@@ -2,6 +2,7 @@
 * 2027.2.0-beta1: [gateway-api-web](https://sdk.inductiveautomation.com/storybook/ignition20272/gateway-api-web/2027.2.0-beta1/index.html)
 
 ### 8.3
+* 8.3.12-SNAPSHOT: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.12-SNAPSHOT/index.html)
 * 8.3.11-rc1: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.11-rc1/index.html)
 * 8.3.10: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.10/index.html)
 * 8.3.11-SNAPSHOT: [ignition-web-ui](https://sdk.inductiveautomation.com/storybook/ignition83/ignition-web-ui/8.3.11-SNAPSHOT/index.html)
