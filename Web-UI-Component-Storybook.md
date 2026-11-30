@@ -1,4 +1,5 @@
 ### 2027
+* 2027.2.0-beta3: [gateway-api-web](https://sdk.inductiveautomation.com/storybook/ignition20272/gateway-api-web/2027.2.0-beta3/index.html)
 * 2027.2.0-beta2: [gateway-api-web](https://sdk.inductiveautomation.com/storybook/ignition20272/gateway-api-web/2027.2.0-beta2/index.html)
 * 2027.2.0-beta1: [gateway-api-web](https://sdk.inductiveautomation.com/storybook/ignition20272/gateway-api-web/2027.2.0-beta1/index.html)
 
