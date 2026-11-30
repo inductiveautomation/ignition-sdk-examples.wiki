@@ -2,6 +2,7 @@
 Below is an archive of Ignition Javadocs.
 
 ### 2027
+* [2027.2.0-beta3](https://sdk.inductiveautomation.com/javadoc/ignition20272/2027.2.0-beta3/index.html)
 * [2027.2.0-beta2](https://sdk.inductiveautomation.com/javadoc/ignition20272/2027.2.0-beta2/index.html)
 * [2027.2.0-beta1](https://sdk.inductiveautomation.com/javadoc/ignition20272/2027.2.0-beta1/index.html)
 
